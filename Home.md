@@ -15,4 +15,4 @@ usuario: admin
 contraseña: 1234
 
 # *
-No puede estar CouchDB y Docker iniciados a la vez, verificar si hay uno iniciado antes de iniciar el otro
+No puede estar CouchDB y Docker iniciados a la vez ya que se inician en el mismo puerto, verificar si hay uno iniciado antes de iniciar el otro.
